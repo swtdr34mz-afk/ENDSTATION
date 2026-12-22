@@ -1,6 +1,7 @@
 # Changes
 
 ## Unreleased
+<!-- no-announce -->
 - The first version of ENDSTATION, a true peak limiter with a clipper and a loudness meter [major]
 - A departure board shows the loudness (LUFS) and the true peak, the train is the level
 - Nothing passes the ceiling, not even between the samples
